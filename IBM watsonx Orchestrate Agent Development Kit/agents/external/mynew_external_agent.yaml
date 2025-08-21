@@ -1,0 +1,20 @@
+spec_version: v1
+kind: external
+name: mynew_search_web
+description: searches web and provides weather information about particular location.
+context_access_enabled: true
+context_variables: []
+title: my new search web agent
+tags:
+- wx.ai
+api_url: https://eu-de.ml.cloud.ibm.com/ml/v4/deployments/222f3a85-1e14-46d7-b784-a0fec2a53a4c/ai_service_stream?version=2021-05-01
+auth_scheme: API_KEY
+auth_config:
+  token: <YOUR_API_KEY>
+provider: wx.ai
+chat_params:
+  stream: true
+config:
+  hidden: false
+  enable_cot: false
+nickname: search web

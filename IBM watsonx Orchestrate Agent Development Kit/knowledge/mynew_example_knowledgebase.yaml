@@ -1,0 +1,16 @@
+spec_version: v1
+kind: knowledge_base 
+name: mynew_example_knowledgebase
+description: >
+   This knowledge base provides a comprehensive profile of Robert Kleniewski, covering his professional expertise, personal interests, and innovative contributions. It highlights his career, where he integrates IBM technologies-especially watsonx-into partner solutions. The materials showcase his educational background, notable certifications, and his role in designing IT systems. His inventive work includes patents. Beyond his professional life, the documents detail his deep passion for Harley-Davidson motorcycles, global riding adventures, and hobbies such as sailing and photography, offering a well-rounded view of both his technical acumen and personal pursuits.
+documents:
+   - 'Hobbies Robert Kleniewski.txt'
+   - 'NCEE Ecosystem - Robert Kleniewski.pdf'
+   - 'Patents Robert Kleniewski IBM.txt'
+   - 'Profile Robert Kleniewski.pdf'
+vector_index:
+   embeddings_model_name: ibm/granite-embedding-278m-multilingual
+#ibm/slate-125m-english-rtrvr-v2
+#infloat/multilingual-e5-large
+#ibm/granite-embedding-107m-multilingual
+#ibm/granite-embedding-278m-multilingual

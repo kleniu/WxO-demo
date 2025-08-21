@@ -1,0 +1,53 @@
+Here’s a summary of the three patent documents related to Robert Kleniewski IBM:
+
+---
+
+## 1. WIPO – WO 2021/019398 A1
+
+**Title**: Transferring tokens between blockchain networks
+
+* **Priority (or filing) date**: July 31, 2019
+* **Publication date**: February 4, 2021
+* **Assignee**: International Business Machines Corporation (IBM) 
+* **Summary**: The invention describes a method for transferring tokens across distinct blockchain networks. It covers receipt of approval for the transfer, initiation of issuance on the target chain, and verification that the source token is destroyed (annihilated) on the original chain—effectively enabling atomic cross‑chain token movement. 
+* **Source**: [WO2021019398A1 Transfering tokens between blockchain networks](https://patents.google.com/patent/WO2021019398A1/en)
+* **Designated States (for patent protection)**: 
+  - US – United States
+  - EP – European Patent Office (covers many European countries)
+  - JP – Japan
+  - CN – China
+  - KR – South Korea
+  - CA – Canada
+  - AU – Australia
+  - And many others – Including nearly every country participating in the PCT
+* **Applicant**: 
+International Business Machines Corporation (IBM)
+Address: New Orchard Road, Armonk, New York 10504, US
+---
+
+## 2. Germany – DE112020002340T5
+
+**Title**: Transfer of tokens between blockchain networks
+
+* **Publication number**: DE112020002340T5 (T‑patent, nationally granted version)
+* **Summary**: The German equivalent/patent implementation of the same token transfer mechanism. It details a process for transferring at least one token from a source blockchain network to a target blockchain network, aligning with the WO application’s atomic cross‑chain token movement method.
+* **Source**: [Übertragung von token zwischen blockchain-netzwerken](https://patents.google.com/patent/DE112020002340T5/de)
+* **Patent status**: Pending
+---
+
+## 3. Japan – JP 7493582 B2
+
+* **Title**:ブロックチェーン・ネットワーク間でのトークンの転送
+* **Inventors**: 
+  - Robert Kleniewski, クレニエフスキー・ロバート
+  - Karolina Marzantowicz, マーツァントヴィッツ・カロリーナ
+  - Piotr Godowski, ゴドフスキー・ピオトル
+* **Patent Number**: JP 7493582 B2
+* **Publication Date**: May 31, 2024 (令和6年5月31日)
+* **Registration Date**: May 23, 2024 (令和6年5月23日) 
+* **Patent Number Identifier**: 390009531
+* **Summary**: A method for transferring at least one source token of a set of source tokens from a source blockchain network to a target blockchain network of a target blockchain network system.
+* **Source**: [ブロックチェーン・ネットワーク間でのトークンの転送](https://patents.google.com/patent/JP7493582B2/ja)
+* **Patent status**: Granted
+* **Anticipated expiration**: 2040-07-24
+

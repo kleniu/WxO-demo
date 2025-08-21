@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WxO demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script>
+        window.wxOConfiguration = {
+            
+            /////////////////
+                    orchestrationID: "5e14bc3a944b32e2cbb8a322abf2c78a_52e7b9ca-6baa-4654-ac1b-2dff78b683fb",
+                    hostURL: "https://eu-de.watson-orchestrate.cloud.ibm.com",
+                    rootElementID: "root",
+                    showLauncher: true,
+                    crn: "crn:v1:bluemix:public:watsonx-orchestrate:eu-de:a/5e14bc3a944b32e2cbb8a322abf2c78a:52e7b9ca-6baa-4654-ac1b-2dff78b683fb::",
+                    deploymentPlatform: "ibmcloud",
+                    chatOptions: {
+                        agentId: "f7837935-bd9a-41ea-a644-6274592ee48f",
+                        agentEnvironmentId: "6151fe0a-c3b5-4106-aab2-9cf53afb763f"
+                    },
+            ///////////////
+            layout: {
+                form: 'float',
+                width: '600px',
+                height: '600px',
+                showOrchestrateHeader: true
+            }
+        };
+
+        setTimeout(function () {
+            const script = document.createElement('script');
+            script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+            script.addEventListener('load', function () {
+                wxoLoader.init();
+            });
+            document.head.appendChild(script);
+        }, 0);
+
+        function toggleQR() {
+            const qrImage = document.getElementById('qrImage');
+            qrImage.style.display = qrImage.style.display === 'block' ? 'none' : 'block';
+        }
+    </script>
+</head>
+<body style="margin: 0; padding: 0; background-color: rgb(31, 31, 31); font-family: sans-serif; height: 100vh; display: flex; align-items: center; justify-content: center;">
+
+    <!-- Centered Content -->
+    <div style="text-align: center;">
+        <div style="display: flex; align-items: center; justify-content: center; margin-bottom: 20px; min-width: 1000px; white-space: nowrap;">
+            <div style="
+                width: 160px;
+                height: 160px;
+                border: 16px solid rgb(222, 158, 51);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 100px;
+                color: rgb(222, 158, 51);
+                margin-right: 20px;">
+                👍
+            </div>
+            <div style="text-align: left;">
+                <div style="font-size: 68px; font-weight: bold;">
+                    <span style="color: rgb(77, 147, 206);">WxO</span>
+                    <span style="color: white;">Demo</span>
+                </div>
+                <div style="font-size: 16px; color: grey;">
+                    <div>This is a demonstration of an early alpha version of the WxO system,</div>
+                    <div>intended solely for preview and testing purposes. It is not designed or</div> 
+                    <div>approved for use in any production environments, and its features are</div> 
+                    <div>still under active development. All user interactions within this demo</div> 
+                    <div>are monitored for quality and improvement purposes. Please refrain from</div> 
+                    <div>initiating any actions that could cause harm to people or animals</div>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <a href="javascript:void(0);" onclick="toggleQR();" style="color: white; font-size: 18px; text-decoration: underline;">
+                QR code
+            </a>
+            <div id="qrImage" style="margin-top: 10px; display: none;">
+                <img src="/qr.png" alt="QR Code" style="max-width: 600px;">
+            </div>
+        </div>
+    </div>
+
+    <!-- Watson Chat Embed Root -->
+    <div id="root"></div>
+
+</body>
+</html>

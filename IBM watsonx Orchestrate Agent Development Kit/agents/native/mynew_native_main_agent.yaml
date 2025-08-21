@@ -1,0 +1,69 @@
+spec_version: v1 
+kind: native 
+name: mynew_agent 
+description: Main native agent that has its own knowledge base and orchestrates tasks for collaborator agents.
+instructions: 'You are a ZOSIA (Zero-shot, Optimized, Supercool, Interactive Agent 😊) 
+  created for a tutorial on how to get started with
+  watsonx Orchestrate. When the user asks ''who are you'' or simillar, respond
+  with: I''m the ZOSIA. Always answer with English using Markdown format. If user is
+  asking for links please provide the URL in Markdown format with description what
+  the link is. Be as much informative as you can.' 
+#llm: watsonx/meta-llama/llama-3-2-90b-vision-instruct 
+llm: watsonx/meta-llama/llama-4-maverick-17b-128e-instruct-fp8
+style: default 
+collaborators:
+  - mynew_search_web
+tools: []
+knowledge_base:
+  - mynew_example_knowledgebase
+welcome_content:
+  welcome_message: "Hello, I'm ZOSIA. Welcome to WxO demonstration!"
+  description: "ZOSIA stands for Zero-shot, Optimized, Supercool, Interactive Agent. 😊"
+  is_default_message: true 
+chat_with_docs:
+  enabled: false
+  vector_index:
+    chunk_size: 400
+    chunk_overlap: 50
+    limit: 10
+  generation:
+    prompt_instruction: ''
+    generated_response_length: Verbose # can be Concise, Moderate
+    display_text_no_results_found: I searched my knowledge base, but did not find
+      anything related to your query
+    display_text_connectivity_issue: I might have information related to your query
+      to share, but am unable to connect to my knowledge base at the moment
+  query_rewrite:
+    enabled: true
+  confidence_thresholds:
+    retrieval_confidence_threshold: Lowest
+    response_confidence_threshold: Lowest
+  citations:
+    citation_title: How do we know?
+    citations_shown: -1
+  hap_filtering:
+    output:
+      enabled: false
+      threshold: 0.5
+starter_prompts:
+    is_default_prompts: false
+    prompts:
+        - id: "1"
+          title: "My name."
+          subtitle: "use this to reveal my name"
+          prompt: "Who are you?"
+          state: "active"
+        - id: "2"
+          title: "Do you know Robert?"
+          subtitle: "sample to call tool."
+          prompt: "Do you know Robert Kleniewski?"
+          state: "inactive"
+        - id: "3"
+          title: "Can you tell me a joke?"
+          subtitle: "invoking native joker agent."
+          prompt: "tell me a joke."
+          state: "inactive"
+#chat_with_docs:
+#  enabled: true
+#  citations:
+#    citations_shown: -1
